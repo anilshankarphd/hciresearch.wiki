@@ -387,7 +387,129 @@ By addressing the identified pain points and leveraging opportunities with conte
 
 
 ---
+<html><head></head><body><p><strong>Contrast Between Existing Onboarding and Effective Researcher Onboarding Plan</strong></p>
+<h2><strong>1. Overview of Failures in the Existing Onboarding Document</strong></h2>
+<p>The current onboarding document is <strong>PM-focused</strong>, structured around <strong>team meetings, organizational hierarchy, and project management processes</strong>, while failing to provide <strong>actionable guidance for researchers</strong>. Below is a clear contrast between what is provided and what is missing for an effective research onboarding experience.</p>
+<h3><strong>Existing Onboarding (PM-Focused)</strong></h3>
+<p>❌ <strong>Focuses on Meetings &amp; Structure</strong></p>
+<ul>
+<li>Lists <strong>team meetings</strong> without defining the researcher's role in them.</li>
+<li>Overloads with <strong>team members’ names</strong> but lacks details on <strong>research stakeholders</strong>.</li>
+</ul>
+<p>❌ <strong>Lacks Research-Specific Context</strong></p>
+<ul>
+<li>No <strong>research roadmap, ongoing studies, or previous findings</strong>.</li>
+<li>No <strong>clear research questions, priorities, or methodologies</strong>.</li>
+</ul>
+<p>❌ <strong>No User-Centered Insights</strong></p>
+<ul>
+<li>No mention of <strong>personas, behavioral insights, or existing qualitative/quantitative data</strong>.</li>
+<li>Buries <strong>“Neighbor feedback notes”</strong> deep in the document without analysis guidance.</li>
+</ul>
+<p>❌ <strong>Ignores Research Workflow &amp; Tools</strong></p>
+<ul>
+<li>No explanation of how <strong>research integrates into product development</strong>.</li>
+<li>No <strong>tools (e.g., GitLab, Miro, survey platforms, data analysis software)</strong>.</li>
+<li>No <strong>research documentation standards or storage locations</strong>.</li>
+</ul>
+<hr>
+<h2><strong>2. Effective Researcher Onboarding Plan</strong></h2>
+<p>To properly onboard researchers, the following <strong>structured, research-centric approach</strong> should be used.</p>
+<h3><strong>✅ Research-Specific Overview</strong></h3>
+<ul>
+<li><strong>Mission &amp; Role of Research</strong>: Clearly define how UX research fits into the CVG mission.</li>
+<li><strong>Current Research Initiatives</strong>: Overview of ongoing studies, their goals, and past findings.</li>
+<li><strong>Expected Deliverables</strong>: Define what success looks like (e.g., reports, presentations, usability tests).</li>
+</ul>
+<h3><strong>✅ User &amp; Product Context</strong></h3>
+<ul>
+<li><strong>Who Are the Users?</strong>
+<ul>
+<li>Frontline staff</li>
+<li>Donors</li>
+<li>Supporters</li>
+</ul>
+</li>
+<li><strong>Personas &amp; Key Pain Points</strong>
+<ul>
+<li>What are their needs, behaviors, frustrations?</li>
+</ul>
+</li>
+<li><strong>Where to Find Prior Research</strong>
+<ul>
+<li>Centralized repository with <strong>past user interviews, survey data, and reports</strong>.</li>
+</ul>
+</li>
+</ul>
+<h3><strong>✅ Research Integration into Product Team</strong></h3>
+<ul>
+<li><strong>Researcher's Role in Product Development</strong>
+<ul>
+<li>When to conduct formative vs. summative research</li>
+<li>Decision-making influence points (e.g., backlog refinement, sprint planning)</li>
+</ul>
+</li>
+<li><strong>Collaboration with PMs, Designers, &amp; Engineers</strong>
+<ul>
+<li>How research findings drive roadmap decisions</li>
+<li>Best practices for reporting insights</li>
+</ul>
+</li>
+</ul>
+<h3><strong>✅ Research Workflow &amp; Tools</strong></h3>
+<ul>
+<li><strong>Primary Research Tools</strong>
+<ul>
+<li>GitLab (tracking research initiatives)</li>
+<li>Miro (qualitative analysis &amp; affinity mapping)</li>
+<li>Survey platforms (Qualtrics, Google Forms, etc.)</li>
+<li>Statistical tools (R, Python, SPSS, etc.)</li>
+</ul>
+</li>
+<li><strong>How Research Requests Are Managed</strong>
+<ul>
+<li>Research intake forms</li>
+<li>Prioritization framework for studies</li>
+</ul>
+</li>
+</ul>
+<h3><strong>✅ Research Documentation &amp; Reporting</strong></h3>
+<ul>
+<li><strong>Where Research Lives</strong>
+<ul>
+<li>Document repository with labeled research studies</li>
+</ul>
+</li>
+<li><strong>Standard Research Report Format</strong>
+<ul>
+<li>Abstract, methodology, findings, recommendations</li>
+</ul>
+</li>
+<li><strong>How to Present Research to Executives</strong>
+<ul>
+<li>Quick insights, actionable recommendations, and impact measurement</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2><strong>3. Clear Contrast: Existing vs. Effective Researcher Onboarding</strong></h2>
 
+Aspect | Existing (PM-Focused) Onboarding | Effective Researcher Onboarding
+-- | -- | --
+Purpose | Team structure & meetings | Research impact & workflow
+Meetings & Org Charts | Overloaded, without role clarity | Only relevant research syncs
+Research Roadmap | Missing | Defined ongoing & past studies
+User Personas | Not included | Key personas & pain points
+Prior Research Insights | Buried in documents | Accessible summaries & reports
+Integration with Product | Not mentioned | Defined collaboration process
+Research Tools & Methods | No references | Defined tools & processes
+Reporting Research | Not covered | Standard formats & presentation
+
+
+<hr>
+<h2><strong>4. Conclusion: Why the Existing Onboarding is Useless for Researchers</strong></h2>
+<p>The existing document is ineffective because it <strong>prioritizes team organization over research needs</strong>, lacks <strong>user insights and research methodology</strong>, and <strong>fails to integrate research into the product workflow</strong>. A well-structured onboarding plan should focus on <strong>how researchers contribute to the organization</strong>, what tools they need, and how to apply research findings to improve product development.</p>
+<p>This structured <strong>research onboarding approach ensures clarity, efficiency, and strategic alignment</strong> for UX researchers joining the team.</p></body></html>
 
 # Appendix
 
