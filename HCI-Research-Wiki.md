@@ -92,80 +92,93 @@ The research insights collected through this framework will:
 - **Enhance storytelling approaches** that connect supporter actions to tangible impact.
 
 By embedding research **early and iteratively**, this approach ensures that Live Events are **intuitive, engaging, and aligned with supporter needs**, ultimately **increasing participation, donations, and long-term commitment to Compassion’s mission.**
+# Interview Questions – UX Research & Product Strategy
+
+## I. UX Research & Data-Driven Decision Making
+
+### Core Questions
+1. **Tell us about a time when your research findings significantly changed the direction of a product.**  
+   - How did you convince stakeholders to shift priorities?  
+   - What was the outcome?  
+
+2. **What are the key UX metrics you prioritize when evaluating digital engagement experiences?**  
+   - How do you balance **CSAT, UMUX-Lite, and NPS** with behavioral data?  
+
+3. **How do you integrate mixed-methods research into rapid iteration cycles without slowing down product development?**  
+   - Can you provide an example where your insights helped a team execute faster?  
+
+4. **You’ve worked with A/B testing and behavioral analytics. How do you determine statistical significance when analyzing engagement data?**  
+
+5. **How do you handle conflicting research insights, such as qualitative feedback contradicting quantitative data?**  
 
 ---
-Here is a set of tailored interview questions for you, designed to assess your expertise in UX research, quantitative analysis, product strategy, and cross-functional leadership, with a focus on CVG Live Events and Supporter engagement.
 
-⸻
+## II. Engagement & Behavior Research
 
-I. UX Research & Data-Driven Decision Making
-	1.	Tell us about a time when your research findings significantly changed the direction of a product.
-	•	How did you convince stakeholders to shift priorities?
-	•	What was the outcome?
-	2.	What are the key UX metrics you prioritize when evaluating digital event experiences?
-	•	How do you balance CSAT, UMUX-Lite, and NPS with behavioral data?
-	3.	How do you integrate mixed-methods research into rapid iteration cycles without slowing down product development?
-	•	Can you provide an example where your insights helped a team execute faster?
-	4.	You’ve worked with A/B testing and behavioral analytics. How do you determine statistical significance when analyzing event engagement data?
-	5.	How do you handle conflicting research insights, such as qualitative feedback contradicting quantitative data?
+### Core Questions
+6. **A new platform is launching to engage high-impact users. What research questions would you prioritize before launch?**  
+   - How would you structure the study?  
 
-⸻
+7. **What methods would you use to understand why users disengage mid-session?**  
 
-II. Live Events & Supporter Engagement Research
-	6.	Compassion is launching a new Live Events platform to engage high-impact donors. What research questions would you prioritize before launch?
-	•	How would you structure the study?
-	7.	What methods would you use to understand why supporters disengage from live events mid-session?
-	8.	Describe an experiment you would design to optimize in-event donation behavior.
-	•	How would you validate the results?
-	9.	How do you ensure research findings drive measurable product improvements rather than just generating reports?
-	10.	What’s the best way to collect event feedback in a low-friction manner, considering that CVG’s app is not instrumented for in-app surveys?
+8. **Describe an experiment you would design to optimize donation or purchase behavior.**  
+   - How would you validate the results?  
 
-⸻
+9. **How do you ensure research findings drive measurable product improvements rather than just generating reports?**  
 
-III. Product Strategy & Cross-Functional Leadership
-	11.	You often work with PMs who “think they know personas.” How do you educate them on evidence-based persona development?
-	12.	Tell me about a time when you had to push back on a PM’s decision using research findings.
+10. **What’s the best way to collect user feedback in a low-friction manner, considering the platform is not instrumented for in-app surveys?**  
 
-	•	What approach did you take?
+---
 
-	13.	What frameworks do you use when prioritizing research initiatives across multiple teams and products?
-	14.	How do you ensure your research findings lead to real product changes when working with resistant stakeholders?
-	15.	If you were leading UX research for the Live Events initiative, what would be your first three steps?
+## III. Product Strategy & Cross-Functional Leadership
 
-⸻
+### Core Questions
+11. **You often work with PMs who “think they know personas.” How do you educate them on evidence-based persona development?**  
 
-IV. Problem-Solving Scenarios (CVG-Specific)
+12. **Tell me about a time when you had to push back on a PM’s decision using research findings.**  
+   - What approach did you take?  
 
-Scenario 1: Donor Drop-Off Issue
-	•	Context: Event data shows that 60% of attendees drop off within the first 10 minutes.
-	•	Challenge: The PM believes this is due to content length, but qualitative research suggests technical issues.
-	•	Question: How would you design a study to uncover the root cause and align stakeholders on the right solution?
+13. **What frameworks do you use when prioritizing research initiatives across multiple teams and products?**  
 
-Scenario 2: A/B Testing Ethical Considerations
-	•	Context: A new event feature doubles donations but significantly reduces Q&A engagement.
-	•	Question: How do you balance revenue optimization with engagement quality?
+14. **How do you ensure your research findings lead to real product changes when working with resistant stakeholders?**  
 
-Scenario 3: Cross-Functional Tension
-	•	Context: Engineering wants to prioritize performance fixes, while marketing demands more engagement tools.
-	•	Question: How do you use research insights to mediate this conflict?
+15. **If you were leading UX research for a high-impact initiative, what would be your first three steps?**  
 
-Scenario 4: Persona Mismatch
-	•	Context: PMs insist that high-impact donors primarily engage via mobile, but data shows desktop usage dominates.
-	•	Question: How do you correct this misconception and drive feature prioritization accordingly?
+---
 
-⸻
+## IV. Problem-Solving Scenarios
 
-V. Final Reflections
-	16.	What is your philosophy on research democratization?
+### Scenario 1: User Drop-Off Issue  
+- **Context:** Data shows that **60% of users drop off within the first 10 minutes** of an experience.  
+- **Challenge:** The PM believes this is due to **content length**, but qualitative research suggests **technical issues**.  
+- **Question:** How would you design a study to uncover the root cause and align stakeholders on the right solution?  
 
-	•	Should everyone have access to user data, or should research insights be tightly controlled?
+### Scenario 2: A/B Testing Ethical Considerations  
+- **Context:** A new feature **doubles conversion rates** but significantly **reduces engagement with community features**.  
+- **Question:** How do you balance **revenue optimization** with **long-term engagement health**?  
 
-	17.	How do you measure the success of your own work as a UX researcher?
-	18.	What’s a controversial UX or research opinion you hold?
-	19.	If you had full autonomy to shape research strategy at CVG, what would you change first?
-	20.	What excites you most about the Live Events initiative at Compassion?
+### Scenario 3: Cross-Functional Tension  
+- **Context:** Engineering wants to prioritize **performance fixes**, while marketing demands more **engagement tools**.  
+- **Question:** How do you use research insights to mediate this conflict?  
 
-⸻
+### Scenario 4: Persona Mismatch  
+- **Context:** PMs insist that **high-impact users engage primarily via mobile**, but data shows **desktop usage dominates**.  
+- **Question:** How do you correct this misconception and drive feature prioritization accordingly?  
 
-This set of high-impact questions is tailored for your expertise and ensures you can demonstrate your value as a senior quantitative UX researcher with a strategic mindset.
+---
+
+## V. Final Reflections  
+
+16. **What is your philosophy on research democratization?**  
+   - Should everyone have access to user data, or should research insights be tightly controlled?  
+
+17. **How do you measure the success of your own work as a UX researcher?**  
+
+18. **What’s a controversial UX or research opinion you hold?**  
+
+19. **If you had full autonomy to shape research strategy for an organization, what would you change first?**  
+
+20. **What excites you most about working on user engagement experiences?**  
+
+---
 
