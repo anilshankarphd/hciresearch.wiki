@@ -93,3 +93,79 @@ The research insights collected through this framework will:
 
 By embedding research **early and iteratively**, this approach ensures that Live Events are **intuitive, engaging, and aligned with supporter needs**, ultimately **increasing participation, donations, and long-term commitment to Compassion’s mission.**
 
+---
+Here is a set of tailored interview questions for you, designed to assess your expertise in UX research, quantitative analysis, product strategy, and cross-functional leadership, with a focus on CVG Live Events and Supporter engagement.
+
+⸻
+
+I. UX Research & Data-Driven Decision Making
+	1.	Tell us about a time when your research findings significantly changed the direction of a product.
+	•	How did you convince stakeholders to shift priorities?
+	•	What was the outcome?
+	2.	What are the key UX metrics you prioritize when evaluating digital event experiences?
+	•	How do you balance CSAT, UMUX-Lite, and NPS with behavioral data?
+	3.	How do you integrate mixed-methods research into rapid iteration cycles without slowing down product development?
+	•	Can you provide an example where your insights helped a team execute faster?
+	4.	You’ve worked with A/B testing and behavioral analytics. How do you determine statistical significance when analyzing event engagement data?
+	5.	How do you handle conflicting research insights, such as qualitative feedback contradicting quantitative data?
+
+⸻
+
+II. Live Events & Supporter Engagement Research
+	6.	Compassion is launching a new Live Events platform to engage high-impact donors. What research questions would you prioritize before launch?
+	•	How would you structure the study?
+	7.	What methods would you use to understand why supporters disengage from live events mid-session?
+	8.	Describe an experiment you would design to optimize in-event donation behavior.
+	•	How would you validate the results?
+	9.	How do you ensure research findings drive measurable product improvements rather than just generating reports?
+	10.	What’s the best way to collect event feedback in a low-friction manner, considering that CVG’s app is not instrumented for in-app surveys?
+
+⸻
+
+III. Product Strategy & Cross-Functional Leadership
+	11.	You often work with PMs who “think they know personas.” How do you educate them on evidence-based persona development?
+	12.	Tell me about a time when you had to push back on a PM’s decision using research findings.
+
+	•	What approach did you take?
+
+	13.	What frameworks do you use when prioritizing research initiatives across multiple teams and products?
+	14.	How do you ensure your research findings lead to real product changes when working with resistant stakeholders?
+	15.	If you were leading UX research for the Live Events initiative, what would be your first three steps?
+
+⸻
+
+IV. Problem-Solving Scenarios (CVG-Specific)
+
+Scenario 1: Donor Drop-Off Issue
+	•	Context: Event data shows that 60% of attendees drop off within the first 10 minutes.
+	•	Challenge: The PM believes this is due to content length, but qualitative research suggests technical issues.
+	•	Question: How would you design a study to uncover the root cause and align stakeholders on the right solution?
+
+Scenario 2: A/B Testing Ethical Considerations
+	•	Context: A new event feature doubles donations but significantly reduces Q&A engagement.
+	•	Question: How do you balance revenue optimization with engagement quality?
+
+Scenario 3: Cross-Functional Tension
+	•	Context: Engineering wants to prioritize performance fixes, while marketing demands more engagement tools.
+	•	Question: How do you use research insights to mediate this conflict?
+
+Scenario 4: Persona Mismatch
+	•	Context: PMs insist that high-impact donors primarily engage via mobile, but data shows desktop usage dominates.
+	•	Question: How do you correct this misconception and drive feature prioritization accordingly?
+
+⸻
+
+V. Final Reflections
+	16.	What is your philosophy on research democratization?
+
+	•	Should everyone have access to user data, or should research insights be tightly controlled?
+
+	17.	How do you measure the success of your own work as a UX researcher?
+	18.	What’s a controversial UX or research opinion you hold?
+	19.	If you had full autonomy to shape research strategy at CVG, what would you change first?
+	20.	What excites you most about the Live Events initiative at Compassion?
+
+⸻
+
+This set of high-impact questions is tailored for your expertise and ensures you can demonstrate your value as a senior quantitative UX researcher with a strategic mindset.
+
